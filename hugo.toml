@@ -1,0 +1,8 @@
+baseURL = 'https://mcmengde.github.io/'
+languageCode = 'zh-CN'
+title = "Mengde's blogs"
+theme = "PaperMod"
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
